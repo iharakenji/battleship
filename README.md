@@ -2,4 +2,4 @@
 
 Battleship Puzzle.
 
-https://battleship-74d4f.web.app/
+公開は終了しました（2026 年 12 月）
